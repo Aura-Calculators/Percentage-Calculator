@@ -1,0 +1,2994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Percentage Calculator — Calculate Percentages, % Change, Discounts &amp; Ratios Free</title>
+  <meta name="description" content="Free instant percentage calculator for everyday math. Compute percentage of a number, percentage ratios, % increase or decrease, discounts, tax, and bulk lists with live formulas." />
+  <meta name="keywords" content="percentage calculator, calculate percentage, percentage change calculator, percentage increase, percentage decrease, discount calculator, what percent of, ratio calculator" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://percentlab.example.com/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Percentage Calculator — Calculate Percentages, % Change, Discounts & Ratios Free" />
+  <meta property="og:description" content="Instant browser-based percentage solvers with live formula breakdowns, visual ratio bars, decimal precision controls, and bulk batch processing." />
+  <meta property="og:url" content="https://percentlab.example.com/" />
+  <meta property="og:site_name" content="PercentLab" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Percentage Calculator — Free Instant % Change, Discount & Ratio Tool" />
+  <meta name="twitter:description" content="Solve any percentage problem in real time with step-by-step equations, visual ratio bars, and bulk list calculation." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ===================================================================== -->
+  <!-- GOOGLE ANALYTICS (GA4) PLACEHOLDER                                    -->
+  <!-- Paste your Google Analytics (G-XXXXXXXXXX) snippet directly below.    -->
+  <!-- ===================================================================== -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <!-- Structured Data: WebApplication & FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "PercentLab Percentage Calculator",
+        "url": "https://percentlab.example.com/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Runs locally in browser.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free, instant, client-side percentage calculator featuring four core percentage modes, live formula breakdowns, visual ratio bars, decimal precision controls, and bulk number batch processing."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you calculate a percentage of a number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide the percentage by 100 to convert it into a decimal, then multiply by the base number. Formula: (Percentage ÷ 100) × Number. For example, 15% of 240 is (15 ÷ 100) × 240 = 36."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the formula for percentage increase and percentage decrease?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subtract the old value from the new value, divide that difference by the absolute value of the old value, and multiply by 100: ((New Value − Old Value) ÷ |Old Value|) × 100. A positive result indicates a percentage increase; a negative result indicates a percentage decrease."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I find out what percentage one number is of another?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide the part (first number) by the whole (second number) and multiply the result by 100. Formula: (Part ÷ Whole) × 100. For instance, 45 out of 180 is (45 ÷ 180) × 100 = 25%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I find the original price before a percentage discount?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide the sale price by (1 minus the discount percentage expressed as a decimal). Formula: Original Price = Sale Price ÷ (1 − (Discount % ÷ 100)). For example, if a jacket costs $80 after a 20% discount, the original price was $80 ÷ 0.80 = $100."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between percentage change and percentage points?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Percentage points measure the simple arithmetic difference between two percentages (e.g., an interest rate rising from 4% to 6% increases by 2 percentage points). Percentage change measures the relative growth compared to the starting value ((6 − 4) ÷ 4 × 100 = 50% relative increase)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can't you calculate a percentage change starting from zero?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Percentage change divides the difference by the starting (old) value. Because division by zero is mathematically undefined, moving from 0 to any non-zero number cannot be expressed as a finite percentage increase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are two consecutive 10% discounts equal to a single 20% discount?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Stacked discounts apply sequentially. A 10% discount on $100 brings the price to $90, and a second 10% discount takes 10% off $90 ($9), resulting in $81—an effective total discount of 19%, not 20%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I add sales tax or a tip using percentages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multiply your subtotal by (1 + Tax or Tip % ÷ 100). For example, to add an 8.5% tax to $120, calculate 120 × 1.085 = $130.20."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I calculate percentages for a whole list of numbers at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Use the Bulk List Batch Tool in the workspace to paste comma-separated or line-by-line numbers, choose whether to subtract a discount, add tax/markup, or extract X% of each value, and copy all formatted results with one click."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my calculation data private and stored securely?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every calculation runs 100% locally inside your web browser using client-side JavaScript. Your numbers are never transmitted to any external server, and optional calculation history is saved strictly in your own browser's localStorage."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #070912;
+      --bg-base: #0c1020;
+      --bg-card: #0e1326;
+      --bg-card-elevated: #131a33;
+      --bg-input: #090d1c;
+      --border-subtle: rgba(248, 250, 252, 0.08);
+      --border-strong: rgba(248, 250, 252, 0.16);
+      --text-primary: #f8fafc;
+      --text-secondary: #9aa5c4;
+      --text-muted: #697596;
+      --accent-violet: #7c3aed;
+      --accent-violet-light: #a855f7;
+      --accent-teal: #14b8a6;
+      --accent-teal-light: #2dd4bf;
+      --accent-coral: #f43f5e;
+      --accent-coral-soft: rgba(244, 63, 94, 0.14);
+      --accent-teal-soft: rgba(20, 184, 166, 0.14);
+      --accent-violet-soft: rgba(124, 58, 237, 0.16);
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-xl: 24px;
+      --shadow-card: 0 18px 45px -18px rgba(2, 4, 14, 0.85);
+      --shadow-glow: 0 0 40px -10px rgba(124, 58, 237, 0.35);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 80% 50% at 20% -5%, rgba(124, 58, 237, 0.22), transparent 60%),
+        radial-gradient(ellipse 70% 45% at 85% 5%, rgba(20, 184, 166, 0.15), transparent 60%),
+        linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-base) 45%, var(--bg-deep) 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Architectural Grid Overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(248, 250, 252, 0.022) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(248, 250, 252, 0.022) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .tabular {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sticky Glassmorphic Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 9, 18, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-emblem {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-violet), var(--accent-teal));
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 20px -4px rgba(124, 58, 237, 0.5);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .brand-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(45, 212, 191, 0.14);
+      color: var(--accent-teal-light);
+      border: 1px solid rgba(45, 212, 191, 0.25);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--accent-violet) 0%, #6d28d9 50%, #0d9488 100%);
+      background-size: 160% 160%;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.2s ease, background-position 0.3s ease;
+      box-shadow: 0 8px 24px -6px rgba(124, 58, 237, 0.55);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background-position: 100% 50%;
+      box-shadow: 0 12px 28px -6px rgba(20, 184, 166, 0.45);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 58px 0 36px;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(14, 19, 38, 0.85);
+      border: 1px solid var(--border-strong);
+      color: var(--accent-teal-light);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero-eyebrow .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-teal-light);
+      box-shadow: 0 0 10px var(--accent-teal-light);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.6vw, 3.45rem);
+      font-weight: 800;
+      line-height: 1.13;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin: 0 auto 18px;
+      background: linear-gradient(180deg, #ffffff 15%, #cbd5f5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      color: var(--text-secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: rgba(14, 19, 38, 0.85);
+      border: 1px solid var(--border-strong);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-card-elevated);
+      border-color: rgba(168, 85, 247, 0.45);
+    }
+
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(14, 19, 38, 0.72);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .trust-pill svg {
+      color: var(--accent-teal-light);
+      flex-shrink: 0;
+    }
+
+    /* Adsterra Policy-Safe Centered Containers */
+    .ad-wrapper {
+      margin: 26px auto;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(14, 19, 38, 0.45);
+      border: 1px dashed rgba(248, 250, 252, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .ad-label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      user-select: none;
+    }
+
+    .ad-slot-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .ad-slot-leaderboard {
+      min-height: 90px;
+    }
+
+    .ad-slot-native {
+      min-height: 110px;
+    }
+
+    .ad-slot-article {
+      min-height: 100px;
+    }
+
+    /* Workspace & Smart Filter Controls */
+    .workspace-section {
+      padding: 24px 0 48px;
+    }
+
+    .control-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .control-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .filter-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .chip-btn {
+      padding: 7px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-input);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .chip-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .chip-btn.active {
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.28), rgba(20, 184, 166, 0.22));
+      border-color: var(--accent-violet-light);
+      color: var(--text-primary);
+      box-shadow: 0 0 18px -4px rgba(168, 85, 247, 0.45);
+    }
+
+    .display-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .select-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 5px 10px;
+    }
+
+    .select-wrap label {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .select-wrap select {
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .select-wrap select option {
+      background: var(--bg-card);
+      color: var(--text-primary);
+    }
+
+    .toggle-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle-pill input {
+      accent-color: var(--accent-teal);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    /* Solvers Grid */
+    .solvers-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .solvers-grid.single-focus {
+      grid-template-columns: minmax(0, 820px);
+      justify-content: center;
+    }
+
+    .solver-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: border-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .solver-card:hover {
+      border-color: rgba(168, 85, 247, 0.32);
+    }
+
+    .solver-card.hidden {
+      display: none;
+    }
+
+    .solver-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .solver-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-teal-light);
+      margin-bottom: 4px;
+    }
+
+    .solver-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .solver-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .icon-btn-reset {
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: rgba(248, 250, 252, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .icon-btn-reset:hover {
+      color: var(--text-primary);
+      background: rgba(248, 250, 252, 0.09);
+    }
+
+    /* Solver Inputs */
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-box label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .input-wrap input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 11px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .input-wrap input:focus {
+      border-color: var(--accent-violet-light);
+      box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2);
+    }
+
+    .input-suffix {
+      position: absolute;
+      right: 13px;
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    /* Mode Segmented Switch for Add/Subtract */
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--bg-input);
+      padding: 5px;
+      border-radius: 11px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .mode-switch button {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mode-switch button.active-add {
+      background: var(--accent-teal-soft);
+      color: var(--accent-teal-light);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+    }
+
+    .mode-switch button.active-sub {
+      background: var(--accent-coral-soft);
+      color: #fda4af;
+      border: 1px solid rgba(244, 63, 94, 0.35);
+    }
+
+    /* Result Box & Visual Ratio/Delta Bar */
+    .result-panel {
+      background: linear-gradient(145deg, rgba(19, 26, 51, 0.92), rgba(9, 13, 28, 0.95));
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .result-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .result-caption {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .result-main {
+      font-family: var(--font-mono);
+      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      word-break: break-all;
+    }
+
+    .result-main.positive {
+      color: var(--accent-teal-light);
+    }
+
+    .result-main.negative {
+      color: #fb7185;
+    }
+
+    .result-secondary-note {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    /* Signature Visual Ratio & Delta Bar */
+    .ratio-bar-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .ratio-bar-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .ratio-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(248, 250, 252, 0.08);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .ratio-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-violet), var(--accent-teal-light));
+      transition: width 0.32s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+    }
+
+    .ratio-fill.delta-neg {
+      background: linear-gradient(90deg, #e11d48, #fb7185);
+    }
+
+    .ratio-fill.delta-pos {
+      background: linear-gradient(90deg, #0d9488, #2dd4bf);
+    }
+
+    /* Live Formula Pill */
+    .formula-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 9px;
+      background: rgba(7, 9, 18, 0.75);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: #c4b5fd;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .formula-pill span.fx-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: rgba(124, 58, 237, 0.28);
+      color: #e9d5ff;
+      flex-shrink: 0;
+    }
+
+    /* Card Action Buttons */
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .action-btn {
+      flex: 1;
+      min-width: 110px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      background: rgba(248, 250, 252, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .action-btn:hover {
+      background: rgba(124, 58, 237, 0.22);
+      border-color: rgba(168, 85, 247, 0.45);
+    }
+
+    .action-btn.copied {
+      background: rgba(20, 184, 166, 0.22);
+      border-color: var(--accent-teal-light);
+      color: var(--accent-teal-light);
+    }
+
+    /* Bulk Batch Tool & Calculation History */
+    .secondary-workspace {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      margin-top: 24px;
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .panel-card.hidden {
+      display: none;
+    }
+
+    .bulk-controls {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 12px;
+    }
+
+    .bulk-select, .bulk-percent-input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      outline: none;
+    }
+
+    .bulk-percent-input {
+      font-family: var(--font-mono);
+    }
+
+    .bulk-io-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .bulk-textarea {
+      width: 100%;
+      min-height: 155px;
+      padding: 12px;
+      border-radius: 11px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      resize: vertical;
+      outline: none;
+    }
+
+    .bulk-textarea:focus {
+      border-color: var(--accent-teal-light);
+    }
+
+    .bulk-output-box {
+      min-height: 155px;
+      max-height: 220px;
+      overflow-y: auto;
+      padding: 12px;
+      border-radius: 11px;
+      background: rgba(9, 13, 28, 0.9);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      line-height: 1.65;
+      color: var(--accent-teal-light);
+      white-space: pre-wrap;
+    }
+
+    /* History Tape */
+    .history-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .history-chip {
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .history-chip.active {
+      background: rgba(45, 212, 191, 0.16);
+      border-color: var(--accent-teal-light);
+      color: var(--accent-teal-light);
+    }
+
+    .history-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      max-height: 235px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .history-item {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .history-item-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .history-item-mode {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-violet-light);
+    }
+
+    .history-item-eq {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .history-copy-mini {
+      padding: 5px 9px;
+      border-radius: 7px;
+      background: rgba(248, 250, 252, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .history-copy-mini:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-teal-light);
+    }
+
+    .history-empty {
+      text-align: center;
+      padding: 32px 14px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border: 1px dashed var(--border-subtle);
+      border-radius: 11px;
+    }
+
+    /* Section Headings */
+    .section-block {
+      padding: 56px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 38px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-teal-light);
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.7rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    /* 8-Card Feature Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(45, 212, 191, 0.35);
+    }
+
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.22), rgba(20, 184, 166, 0.22));
+      border: 1px solid rgba(248, 250, 252, 0.1);
+      display: grid;
+      place-items: center;
+      color: var(--accent-teal-light);
+    }
+
+    .feature-card h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .feature-card p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* 3-Step Visual Guide */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .step-card {
+      background: linear-gradient(160deg, var(--bg-card) 0%, rgba(19, 26, 51, 0.7) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      position: relative;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-violet-light);
+      background: var(--accent-violet-soft);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      padding: 4px 11px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* Long-Form SEO Editorial Guide */
+    .editorial-shell {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: clamp(24px, 4vw, 46px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .editorial-shell h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 34px 0 14px;
+      color: var(--text-primary);
+    }
+
+    .editorial-shell h2:first-child {
+      margin-top: 0;
+    }
+
+    .editorial-shell h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 24px 0 10px;
+      color: #e2e8f0;
+    }
+
+    .editorial-shell p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      line-height: 1.78;
+      margin-bottom: 16px;
+    }
+
+    .editorial-shell ul, .editorial-shell ol {
+      margin: 0 0 18px 22px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      line-height: 1.75;
+    }
+
+    .editorial-shell li {
+      margin-bottom: 8px;
+    }
+
+    .editorial-shell strong {
+      color: var(--text-primary);
+    }
+
+    .formula-callout {
+      margin: 18px 0;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: var(--bg-input);
+      border-left: 4px solid var(--accent-teal-light);
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .formula-table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .formula-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.88rem;
+    }
+
+    .formula-table th {
+      background: rgba(19, 26, 51, 0.95);
+      color: var(--text-primary);
+      padding: 12px 15px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .formula-table td {
+      padding: 12px 15px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .formula-table td.mono-cell {
+      font-family: var(--font-mono);
+      color: var(--accent-teal-light);
+      font-size: 0.82rem;
+    }
+
+    /* Interactive Accordion FAQ */
+    .faq-list {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .faq-item[open] {
+      border-color: rgba(168, 85, 247, 0.4);
+    }
+
+    .faq-question {
+      list-style: none;
+      padding: 18px 22px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-question::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: rgba(248, 250, 252, 0.05);
+      display: grid;
+      place-items: center;
+      color: var(--accent-teal-light);
+      flex-shrink: 0;
+      transition: transform 0.22s ease;
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 22px 20px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      line-height: 1.7;
+      border-top: 1px solid rgba(248, 250, 252, 0.04);
+      padding-top: 14px;
+    }
+
+    /* Multi-Column Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(7, 9, 18, 0.92);
+      padding: 52px 0 32px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+
+    .footer-desc {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      margin-top: 14px;
+      max-width: 310px;
+      line-height: 1.65;
+    }
+
+    .footer-col h4 {
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .footer-col a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.18s ease;
+    }
+
+    .footer-col a:hover {
+      color: var(--accent-teal-light);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .secondary-workspace {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .solvers-grid {
+        grid-template-columns: 1fr;
+      }
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .bulk-io-grid {
+        grid-template-columns: 1fr;
+      }
+      .bulk-controls {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .input-row {
+        grid-template-columns: 1fr;
+      }
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="PercentLab Home">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+            <circle cx="6.5" cy="6.5" r="2.5"></circle>
+            <circle cx="17.5" cy="17.5" r="2.5"></circle>
+          </svg>
+        </div>
+        <span class="brand-title">PercentLab <span class="brand-badge">RatioPro</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#workspace">Calculators</a>
+        <a href="#bulk-workspace">Bulk &amp; Filters</a>
+        <a href="#formula-guide">Formula Guide</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#workspace" class="btn-primary">Calculate Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Precision Ratio &amp; Percentage Engine &bull; Instant Client-Side Math</span>
+        </div>
+        <h1>Fast, accurate percentage calculator for everyday math</h1>
+        <p class="hero-sub">
+          Compute percentages of any number, part-to-whole ratios, percentage increases or decreases, discounts, and bulk lists in real time—complete with live step-by-step equations and visual proportion bars.
+        </p>
+        <div class="hero-actions">
+          <a href="#workspace" class="btn-primary">Start Calculating</a>
+          <a href="#formula-guide" class="btn-secondary">Explore Formulas</a>
+        </div>
+        <div class="trust-pills" role="list">
+          <span class="trust-pill" role="listitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            4 Core Solvers
+          </span>
+          <span class="trust-pill" role="listitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Decimal &amp; Comma Filters
+          </span>
+          <span class="trust-pill" role="listitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Bulk List Tool
+          </span>
+          <span class="trust-pill" role="listitem">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            100% Private
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ADSTERRA AD SLOT #1: TOP LEADERBOARD (728x90 Desktop / Responsive)    -->
+    <!-- Placed cleanly below Hero and above Workspace to prevent misclicks.   -->
+    <!-- ===================================================================== -->
+    <div class="container">
+      <aside class="ad-wrapper" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <div id="ad-slot-top" class="ad-slot-box ad-slot-leaderboard">
+          <!-- PASTE ADSTERRA 728x90 / RESPONSIVE LEADERBOARD <script> TAG HERE -->
+        </div>
+      </aside>
+    </div>
+
+    <!-- Interactive Calculator Workspace -->
+    <section id="workspace" class="workspace-section" aria-label="Interactive Percentage Calculators">
+      <div class="container">
+
+        <!-- Smart Filters & Display Controls -->
+        <div class="control-bar" role="region" aria-label="Calculator Mode and Formatting Filters">
+          <div class="control-row">
+            <div class="filter-group" role="tablist" aria-label="Solver View Filter">
+              <span class="filter-label">View Mode:</span>
+              <button type="button" class="chip-btn active" data-mode-filter="all">All 4 Solvers</button>
+              <button type="button" class="chip-btn" data-mode-filter="pct-of">% of Number</button>
+              <button type="button" class="chip-btn" data-mode-filter="what-pct">Is What %</button>
+              <button type="button" class="chip-btn" data-mode-filter="pct-change">% Change</button>
+              <button type="button" class="chip-btn" data-mode-filter="add-sub">Add / Subtract (%)</button>
+              <button type="button" class="chip-btn" data-mode-filter="bulk">Bulk List</button>
+            </div>
+
+            <div class="display-controls">
+              <div class="select-wrap">
+                <label for="precisionSelect">Precision:</label>
+                <select id="precisionSelect">
+                  <option value="auto" selected>Auto (Smart)</option>
+                  <option value="2">2 Decimals</option>
+                  <option value="4">4 Decimals</option>
+                  <option value="0">Whole Number</option>
+                </select>
+              </div>
+
+              <label class="toggle-pill" for="commaToggle">
+                <input type="checkbox" id="commaToggle" checked />
+                <span>Comma Separators (1,250.50)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Core Interactive Percentage Solvers -->
+        <div id="solversGrid" class="solvers-grid">
+
+          <!-- SOLVER 1: Percentage of a Number -->
+          <article class="solver-card" data-solver="pct-of">
+            <div class="solver-header">
+              <div>
+                <span class="solver-tag">Mode 01 &bull; Part Extraction</span>
+                <h2 class="solver-title">Percentage of a Number</h2>
+                <p class="solver-subtitle">What is [X]% of [Y]?</p>
+              </div>
+              <button type="button" class="icon-btn-reset" data-reset="s1" title="Reset Solver 1">Reset</button>
+            </div>
+
+            <div class="input-row">
+              <div class="field-box">
+                <label for="s1-pct">Percentage (X)</label>
+                <div class="input-wrap">
+                  <input type="number" id="s1-pct" step="any" value="15" placeholder="e.g. 15" />
+                  <span class="input-suffix">%</span>
+                </div>
+              </div>
+              <div class="field-box">
+                <label for="s1-base">Base Number (Y)</label>
+                <div class="input-wrap">
+                  <input type="number" id="s1-base" step="any" value="840" placeholder="e.g. 840" />
+                </div>
+              </div>
+            </div>
+
+            <div class="result-panel" aria-live="polite">
+              <div class="result-top">
+                <span class="result-caption">Calculated Share</span>
+                <span id="s1-secondary" class="result-secondary-note">Remaining: 714 (85%)</span>
+              </div>
+              <div id="s1-result" class="result-main tabular">126</div>
+
+              <div class="ratio-bar-wrap">
+                <div class="ratio-bar-meta">
+                  <span id="s1-bar-left">Share: 15%</span>
+                  <span id="s1-bar-right">Remainder: 85%</span>
+                </div>
+                <div class="ratio-track">
+                  <div id="s1-bar-fill" class="ratio-fill" style="width: 15%;"></div>
+                </div>
+              </div>
+
+              <div class="formula-pill">
+                <span class="fx-badge">f(x)</span>
+                <span id="s1-formula">15% of 840 = (15 ÷ 100) × 840 = 126</span>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="action-btn" data-copy-target="s1-result" data-log-mode="pct-of" data-log-id="s1">Copy Result</button>
+              <button type="button" class="action-btn" data-copy-target="s1-formula" data-log-mode="pct-of" data-log-id="s1">Copy Formula</button>
+            </div>
+          </article>
+
+          <!-- SOLVER 2: Percentage Ratio ("Is What % Of") -->
+          <article class="solver-card" data-solver="what-pct">
+            <div class="solver-header">
+              <div>
+                <span class="solver-tag">Mode 02 &bull; Proportion Ratio</span>
+                <h2 class="solver-title">Percentage Ratio (Is What % Of)</h2>
+                <p class="solver-subtitle">[X] is what percentage of [Y]?</p>
+              </div>
+              <button type="button" class="icon-btn-reset" data-reset="s2" title="Reset Solver 2">Reset</button>
+            </div>
+
+            <div class="input-row">
+              <div class="field-box">
+                <label for="s2-part">Part Value (X)</label>
+                <div class="input-wrap">
+                  <input type="number" id="s2-part" step="any" value="45" placeholder="e.g. 45" />
+                </div>
+              </div>
+              <div class="field-box">
+                <label for="s2-whole">Whole Value (Y)</label>
+                <div class="input-wrap">
+                  <input type="number" id="s2-whole" step="any" value="300" placeholder="e.g. 300" />
+                </div>
+              </div>
+            </div>
+
+            <div class="result-panel" aria-live="polite">
+              <div class="result-top">
+                <span class="result-caption">Proportion Share</span>
+                <span id="s2-secondary" class="result-secondary-note">Unfilled Share: 85% (255)</span>
+              </div>
+              <div id="s2-result" class="result-main tabular">15%</div>
+
+              <div class="ratio-bar-wrap">
+                <div class="ratio-bar-meta">
+                  <span id="s2-bar-left">45 / 300</span>
+                  <span id="s2-bar-right">15% of Whole</span>
+                </div>
+                <div class="ratio-track">
+                  <div id="s2-bar-fill" class="ratio-fill" style="width: 15%;"></div>
+                </div>
+              </div>
+
+              <div class="formula-pill">
+                <span class="fx-badge">f(x)</span>
+                <span id="s2-formula">(45 ÷ 300) × 100 = 15%</span>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="action-btn" data-copy-target="s2-result" data-log-mode="what-pct" data-log-id="s2">Copy Result</button>
+              <button type="button" class="action-btn" data-copy-target="s2-formula" data-log-mode="what-pct" data-log-id="s2">Copy Formula</button>
+            </div>
+          </article>
+
+          <!-- SOLVER 3: Percentage Change (Increase / Decrease) -->
+          <article class="solver-card" data-solver="pct-change">
+            <div class="solver-header">
+              <div>
+                <span class="solver-tag">Mode 03 &bull; Growth &amp; Variance</span>
+                <h2 class="solver-title">Percentage Change (Increase / Decrease)</h2>
+                <p class="solver-subtitle">From [Old Value] to [New Value]</p>
+              </div>
+              <button type="button" class="icon-btn-reset" data-reset="s3" title="Reset Solver 3">Reset</button>
+            </div>
+
+            <div class="input-row">
+              <div class="field-box">
+                <label for="s3-old">Initial / Old Value</label>
+                <div class="input-wrap">
+                  <input type="number" id="s3-old" step="any" value="240" placeholder="e.g. 240" />
+                </div>
+              </div>
+              <div class="field-box">
+                <label for="s3-new">Final / New Value</label>
+                <div class="input-wrap">
+                  <input type="number" id="s3-new" step="any" value="300" placeholder="e.g. 300" />
+                </div>
+              </div>
+            </div>
+
+            <div class="result-panel" aria-live="polite">
+              <div class="result-top">
+                <span id="s3-badge" class="result-caption">Percentage Increase</span>
+                <span id="s3-secondary" class="result-secondary-note">Net Difference (Δ): +60</span>
+              </div>
+              <div id="s3-result" class="result-main positive tabular">+25%</div>
+
+              <div class="ratio-bar-wrap">
+                <div class="ratio-bar-meta">
+                  <span id="s3-bar-left">Direction: Increase</span>
+                  <span id="s3-bar-right">Magnitude: 25%</span>
+                </div>
+                <div class="ratio-track">
+                  <div id="s3-bar-fill" class="ratio-fill delta-pos" style="width: 25%;"></div>
+                </div>
+              </div>
+
+              <div class="formula-pill">
+                <span class="fx-badge">f(x)</span>
+                <span id="s3-formula">((300 − 240) ÷ |240|) × 100 = +25%</span>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="action-btn" data-copy-target="s3-result" data-log-mode="pct-change" data-log-id="s3">Copy Result</button>
+              <button type="button" class="action-btn" data-copy-target="s3-formula" data-log-mode="pct-change" data-log-id="s3">Copy Formula</button>
+            </div>
+          </article>
+
+          <!-- SOLVER 4: Add / Subtract Percentage (Discount, Tax & Markup) -->
+          <article class="solver-card" data-solver="add-sub">
+            <div class="solver-header">
+              <div>
+                <span class="solver-tag">Mode 04 &bull; Discount, Tax &amp; Markup</span>
+                <h2 class="solver-title">Add or Subtract Percentage</h2>
+                <p class="solver-subtitle">Apply tax/markup (+%) or discount (−%) to a base price</p>
+              </div>
+              <button type="button" class="icon-btn-reset" data-reset="s4" title="Reset Solver 4">Reset</button>
+            </div>
+
+            <div class="mode-switch" role="group" aria-label="Add or Subtract Percentage Toggle">
+              <button type="button" id="s4-mode-sub" class="active-sub" data-op="sub">Subtract (−%) Discount</button>
+              <button type="button" id="s4-mode-add" data-op="add">Add (+%) Tax / Markup</button>
+            </div>
+
+            <div class="input-row">
+              <div class="field-box">
+                <label for="s4-base">Base Amount</label>
+                <div class="input-wrap">
+                  <input type="number" id="s4-base" step="any" value="180" placeholder="e.g. 180" />
+                </div>
+              </div>
+              <div class="field-box">
+                <label for="s4-pct">Adjustment (%)</label>
+                <div class="input-wrap">
+                  <input type="number" id="s4-pct" step="any" value="20" placeholder="e.g. 20" />
+                  <span class="input-suffix">%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="result-panel" aria-live="polite">
+              <div class="result-top">
+                <span class="result-caption">Final Total</span>
+                <span id="s4-secondary" class="result-secondary-note">Discount Saved: −36</span>
+              </div>
+              <div id="s4-result" class="result-main tabular">144</div>
+
+              <div class="ratio-bar-wrap">
+                <div class="ratio-bar-meta">
+                  <span id="s4-bar-left">Payable: 80%</span>
+                  <span id="s4-bar-right">Discount: 20%</span>
+                </div>
+                <div class="ratio-track">
+                  <div id="s4-bar-fill" class="ratio-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="formula-pill">
+                <span class="fx-badge">f(x)</span>
+                <span id="s4-formula">180 − (180 × 20%) = 180 − 36 = 144</span>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="action-btn" data-copy-target="s4-result" data-log-mode="add-sub" data-log-id="s4">Copy Total</button>
+              <button type="button" class="action-btn" data-copy-target="s4-formula" data-log-mode="add-sub" data-log-id="s4">Copy Formula</button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Secondary Workspace: Bulk Percentage Batch Tool & Local Calculation History -->
+        <div id="bulk-workspace" class="secondary-workspace">
+
+          <!-- Bonus Bulk Percentage / Discount Batch Tool -->
+          <article id="bulkCard" class="panel-card" data-solver="bulk">
+            <div class="solver-header">
+              <div>
+                <span class="solver-tag">Batch Processor &bull; Multi-Row Math</span>
+                <h2 class="solver-title">Bulk Percentage &amp; Discount List Tool</h2>
+                <p class="solver-subtitle">Paste prices, grades, or metrics (one per line or comma-separated)</p>
+              </div>
+              <button type="button" class="icon-btn-reset" id="bulkResetBtn">Reset</button>
+            </div>
+
+            <div class="bulk-controls">
+              <select id="bulkOpSelect" class="bulk-select" aria-label="Bulk Operation">
+                <option value="sub" selected>Apply Discount (−%)</option>
+                <option value="add">Add Tax / Markup (+%)</option>
+                <option value="of">Find X% of Each Number</option>
+              </select>
+              <div class="input-wrap">
+                <input type="number" id="bulkPctInput" class="bulk-percent-input" step="any" value="15" aria-label="Bulk Percentage Value" />
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+
+            <div class="bulk-io-grid">
+              <div class="field-box">
+                <label for="bulkInputArea">Input Numbers</label>
+                <textarea id="bulkInputArea" class="bulk-textarea" placeholder="Enter numbers separated by new lines or commas...&#10;120&#10;250&#10;499.99&#10;1200">120
+250
+499.99
+1200</textarea>
+              </div>
+              <div class="field-box">
+                <label>Batch Output (<span id="bulkCountLabel">4 items</span>)</label>
+                <div id="bulkOutputBox" class="bulk-output-box" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="action-btn" id="copyBulkValuesBtn">Copy Output Numbers Only</button>
+              <button type="button" class="action-btn" id="copyBulkFullBtn">Copy Full Breakdown</button>
+            </div>
+          </article>
+
+          <!-- Calculation History Tape -->
+          <aside id="historyCard" class="panel-card" aria-label="Recent Calculation History">
+            <div class="solver-header">
+              <div>
+                <span class="solver-tag">Local Storage &bull; Session Tape</span>
+                <h2 class="solver-title">Calculation History</h2>
+                <p class="solver-subtitle">Saved automatically in your browser when you copy or log</p>
+              </div>
+              <button type="button" class="icon-btn-reset" id="clearHistoryBtn">Clear History</button>
+            </div>
+
+            <div class="history-filter-bar" role="group" aria-label="Filter Calculation History">
+              <button type="button" class="history-chip active" data-hfilter="all">All</button>
+              <button type="button" class="history-chip" data-hfilter="pct-of">% of Number</button>
+              <button type="button" class="history-chip" data-hfilter="what-pct">Ratio</button>
+              <button type="button" class="history-chip" data-hfilter="pct-change">% Change</button>
+              <button type="button" class="history-chip" data-hfilter="add-sub">Add/Sub</button>
+            </div>
+
+            <div id="historyList" class="history-list">
+              <div class="history-empty">Click "Copy Result" or "Copy Formula" on any calculator to pin equations here.</div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ADSTERRA AD SLOT #2: MID-PAGE NATIVE / RESPONSIVE BANNER              -->
+    <!-- Placed cleanly below Calculators & Bulk tool, above Feature Grid.     -->
+    <!-- ===================================================================== -->
+    <div class="container">
+      <aside class="ad-wrapper" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <div id="ad-slot-mid-native" class="ad-slot-box ad-slot-native">
+          <!-- PASTE ADSTERRA NATIVE BANNER OR 728x90 / 320x50 <script> TAG HERE -->
+        </div>
+      </aside>
+    </div>
+
+    <!-- 8-Card Feature Grid -->
+    <section class="section-block" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Engine Capabilities</span>
+          <h2 id="features-heading">Built for speed, clarity &amp; accuracy</h2>
+          <p>Everything you need for fast percentage math—engineered to eliminate manual errors, spreadsheet friction, and ambiguous rounding.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>
+            </div>
+            <h3>Four Instant Percentage Modes</h3>
+            <p>Solve part extraction, part-to-whole ratios, percentage growth/decline, and tax or discount adjustments side-by-side without page reloads.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg>
+            </div>
+            <h3>Smart Mode &amp; Precision Filters</h3>
+            <p>Isolate a single solver on small screens, switch between Auto, 2-decimal, 4-decimal, or whole-number rounding, and toggle thousand commas.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+            </div>
+            <h3>Live Formula Breakdowns</h3>
+            <p>Every solver displays the exact step-by-step mathematical equation underneath your answer so you can audit the logic or paste it into reports.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            </div>
+            <h3>Visual Ratio &amp; Delta Bars</h3>
+            <p>See proportions intuitively with dynamic part-to-whole progress bars and color-coded mint-teal vs. coral-rose delta indicators.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            </div>
+            <h3>Discount &amp; Tax Solver</h3>
+            <p>Flip effortlessly between subtracting sale discounts and adding VAT, sales tax, restaurant tips, or retail profit markups.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+            </div>
+            <h3>Bulk Number Processor</h3>
+            <p>Paste dozens of SKU prices, invoice amounts, or test scores at once to apply uniform percentage adjustments in milliseconds.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>Local Calculation History</h3>
+            <p>Keep a filterable audit trail of copied equations inside your browser's local storage, ready to re-copy whenever you switch tabs.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Zero Server Tracking</h3>
+            <p>All arithmetic executes locally in Vanilla JavaScript. Sensitive financial figures, salaries, and pricing sheets never leave your device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Visual Guide -->
+    <section class="section-block" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Workflow</span>
+          <h2 id="steps-heading">Three steps. That's it.</h2>
+          <p>Designed to get you from raw numbers to a verified, copy-ready percentage answer in under five seconds.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">Step 01</span>
+            <h3>Pick a percentage mode or filter</h3>
+            <p>Choose from the four core solvers—or use the top filter bar to focus on a single mode, adjust decimal rounding, or open the bulk list batch processor.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 02</span>
+            <h3>Type your numbers</h3>
+            <p>Enter your percentage, base value, old/new figures, or pasted column of numbers. Results, visual proportion bars, and live formulas update instantaneously as you type.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 03</span>
+            <h3>Copy the answer or full formula</h3>
+            <p>Click <strong>Copy Result</strong> for clean spreadsheet-ready numbers or <strong>Copy Formula</strong> to paste the complete mathematical proof into emails, notes, or invoices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comprehensive Long-Form SEO Editorial Guide (2,000+ Words) -->
+    <section id="formula-guide" class="section-block" aria-labelledby="guide-main-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Reference Manual</span>
+          <h2 id="guide-main-heading">Complete Guide to Percentage Formulas &amp; Real-World Math</h2>
+          <p>Master every percentage equation—from basic ratio conversions and retail discount stacking to business margin analysis and statistical variance.</p>
+        </div>
+
+        <article class="editorial-shell">
+          <h2>What Is a Percentage and Why Does It Matter?</h2>
+          <p>
+            A <strong>percentage</strong> is a standardized way of expressing a number as a fraction of 100. The word itself originates from the Latin phrase <em>per centum</em>, meaning "by the hundred," and is universally denoted by the percent sign (<strong>%</strong>). Rather than comparing raw fractions with mismatched denominators—such as 17 out of 25 versus 53 out of 80—converting both ratios onto a common 100-point scale makes immediate comparison effortless (68% versus 66.25%).
+          </p>
+          <p>
+            Because percentages normalize proportions across vastly different scales, they serve as the foundational language of personal finance, retail pricing, academic grading, software analytics, taxation, and scientific measurement. Whether you are verifying a 15% restaurant gratuity, auditing a 22.5% quarter-over-quarter revenue increase, or stripping a 17% value-added tax out of a supplier invoice, every percentage calculation relies on four fundamental algebraic relationships.
+          </p>
+
+          <div class="formula-table-wrap">
+            <table class="formula-table">
+              <thead>
+                <tr>
+                  <th>Calculation Goal</th>
+                  <th>Standard Equation</th>
+                  <th>Worked Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Percentage of a Number</strong></td>
+                  <td class="mono-cell">(P ÷ 100) × Total = Part</td>
+                  <td>18% of 450 = 0.18 × 450 = <strong>81</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Percentage Ratio (Is What %)</strong></td>
+                  <td class="mono-cell">(Part ÷ Total) × 100 = P%</td>
+                  <td>(72 ÷ 240) × 100 = <strong>30%</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Percentage Increase / Decrease</strong></td>
+                  <td class="mono-cell">((New − Old) ÷ |Old|) × 100</td>
+                  <td>((135 − 100) ÷ 100) × 100 = <strong>+35%</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Add Percentage (+% Tax/Markup)</strong></td>
+                  <td class="mono-cell">Base × (1 + P ÷ 100)</td>
+                  <td>200 × (1 + 0.08) = <strong>216</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Subtract Percentage (−% Discount)</strong></td>
+                  <td class="mono-cell">Base × (1 − P ÷ 100)</td>
+                  <td>200 × (1 − 0.25) = <strong>150</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Reverse Pre-Discount Price</strong></td>
+                  <td class="mono-cell">Sale Price ÷ (1 − P ÷ 100)</td>
+                  <td>150 ÷ (1 − 0.25) = <strong>200</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>1. How to Calculate a Percentage of a Number</h2>
+          <p>
+            Finding a specific percentage of a known whole number is the most frequent everyday math operation. Whenever you calculate a sales commission, determine a down payment on a mortgage, or find out how much protein makes up your daily caloric intake, you are solving the equation: <em>What is X% of Y?</em>
+          </p>
+          <div class="formula-callout">
+            Result = (Percentage ÷ 100) × Base Number
+          </div>
+          <p>
+            To compute this manually or in a spreadsheet, first convert the percentage into its decimal equivalent by dividing by 100 (moving the decimal point two places to the left). Then multiply that decimal by the base number.
+          </p>
+          <ul>
+            <li><strong>Real Estate Commission Example:</strong> An agent earns a <strong>2.5%</strong> commission on a home sold for <strong>$340,000</strong>. Convert 2.5% to <code>0.025</code>, then multiply: <code>0.025 × 340,000 = $8,500</code>.</li>
+            <li><strong>Mental Math Shortcut (10% &amp; 5% Anchor Method):</strong> To estimate 15% of $68 without a calculator, first find 10% by shifting the decimal left one spot (<code>$6.80</code>). Cut that in half to get 5% (<code>$3.40</code>), and add them together (<code>$6.80 + $3.40 = $10.20</code>).</li>
+            <li><strong>Complementary Share Rule:</strong> If 35% of a project budget is allocated to engineering, the remaining unallocated share is automatically <code>100% − 35% = 65%</code>. Mode 01 in our calculator automatically displays both the extracted share and the exact complementary remainder.</li>
+          </ul>
+
+          <h2>2. How to Find What Percentage One Number Is of Another</h2>
+          <p>
+            When you have two raw numbers—a numerator (part) and a denominator (whole)—and want to express their relationship as a percentage, you are solving: <em>X is what percentage of Y?</em> This formula powers academic test grading, survey response rates, conversion funnels, and battery or storage capacity indicators.
+          </p>
+          <div class="formula-callout">
+            Percentage (%) = (Part ÷ Whole) × 100
+          </div>
+          <p>
+            Notice that the order of division is critical. Always divide the target subset (the "is" number) by the total reference pool (the "of" number), then multiply by 100 to shift from a decimal ratio to a percentage.
+          </p>
+          <ul>
+            <li><strong>Exam Score Example:</strong> You answer <strong>43</strong> questions correctly out of <strong>50</strong> total questions. Divide 43 by 50 to get <code>0.86</code>, then multiply by 100 to get <strong>86%</strong>.</li>
+            <li><strong>E-Commerce Conversion Rate Example:</strong> An online store receives <strong>14,500</strong> unique visitors in a week and records <strong>464</strong> completed orders. The conversion rate is <code>(464 ÷ 14,500) × 100 = 3.2%</code>.</li>
+            <li><strong>Percentages Greater Than 100%:</strong> When the part exceeds the whole—for example, a fundraiser raising $12,500 against a $10,000 target—the ratio exceeds 100%: <code>(12,500 ÷ 10,000) × 100 = 125%</code> of the goal.</li>
+          </ul>
+
+          <!-- ===================================================================== -->
+          <!-- ADSTERRA AD SLOT #3: IN-CONTENT ARTICLE BANNER (728x90 / 300x250)     -->
+          <!-- Placed cleanly mid-article between editorial subsections.             -->
+          <!-- ===================================================================== -->
+          <aside class="ad-wrapper" aria-label="Advertisement">
+            <span class="ad-label">Advertisement</span>
+            <div id="ad-slot-article" class="ad-slot-box ad-slot-article">
+              <!-- PASTE ADSTERRA IN-CONTENT 728x90 OR 300x250 <script> TAG HERE -->
+            </div>
+          </aside>
+
+          <h2>3. Percentage Change: Calculating Percentage Increase and Decrease</h2>
+          <p>
+            Measuring relative change over time is essential for tracking stock prices, website traffic, inflation, body weight trends, and year-over-year business growth. Percentage change compares the net difference between a new value and an old value against the original baseline.
+          </p>
+          <div class="formula-callout">
+            Percentage Change (%) = ((New Value − Old Value) ÷ |Old Value|) × 100
+          </div>
+          <p>
+            If the resulting percentage carries a plus sign (<strong>+</strong>), the metric experienced a <strong>percentage increase</strong>. If the result carries a minus sign (<strong>−</strong>), the metric experienced a <strong>percentage decrease</strong>.
+          </p>
+          <h3>Worked Examples of Percentage Growth and Decline</h3>
+          <ol>
+            <li><strong>Salary Raise (Percentage Increase):</strong> Your monthly salary increases from <strong>$4,000</strong> (Old Value) to <strong>$4,520</strong> (New Value). The net difference is <code>4,520 − 4,000 = +520</code>. Divide +520 by 4,000 to get <code>+0.13</code>, then multiply by 100 for a <strong>+13%</strong> raise.</li>
+            <li><strong>Product Markdown (Percentage Decrease):</strong> A laptop drops in price from <strong>$1,250</strong> (Old Value) to <strong>$950</strong> (New Value). The net difference is <code>950 − 1,250 = −300</code>. Divide −300 by 1,250 to get <code>−0.24</code>, yielding a <strong>−24%</strong> price reduction.</li>
+            <li><strong>Edge Case — Starting From Zero:</strong> If a metric starts at <code>0</code> and rises to <code>50</code>, the formula attempts to divide 50 by 0. In mathematics, division by zero is undefined, which is why financial reports label growth from a zero baseline as "N/A" or "New" rather than an infinite percentage.</li>
+          </ol>
+
+          <h2>4. Adding and Subtracting Percentages: Discounts, Taxes, Tips &amp; Markups</h2>
+          <p>
+            In retail checkout, invoicing, and hospitality, you rarely just want the percentage amount in isolation—you need the <strong>final adjusted total</strong> after adding a surcharge or deducting a discount. Using a single multiplier streamlines this into one clean step.
+          </p>
+          <ul>
+            <li><strong>Adding a Percentage (Sales Tax, VAT, GST, or Tip):</strong> Multiply the pre-tax subtotal by <code>(1 + Rate ÷ 100)</code>. If a dinner bill is <strong>$86.00</strong> and you want to leave an <strong>18%</strong> tip, multiply <code>86 × 1.18 = $101.48</code>. The tip portion is $15.48, and the grand total is $101.48.</li>
+            <li><strong>Subtracting a Percentage (Promo Codes &amp; Clearance Discounts):</strong> Multiply the retail price by <code>(1 − Discount ÷ 100)</code>. If a pair of headphones lists for <strong>$220.00</strong> with a <strong>30%</strong> promo code, you pay 70% of the sticker price: <code>220 × 0.70 = $154.00</code>, saving $66.00.</li>
+          </ul>
+
+          <h2>5. Five Common Percentage Pitfalls (And How to Avoid Them)</h2>
+          <p>
+            Even experienced analysts make costly errors when chaining percentages together or reversing markups. Understanding these five traps ensures your calculations stay airtight:
+          </p>
+          <h3>Pitfall A: Asymmetry of Percentage Gains and Losses</h3>
+          <p>
+            A 50% loss followed by a 50% gain does <strong>not</strong> bring you back to even. Suppose an investment portfolio starts at <strong>$1,000</strong> and falls by <strong>50%</strong>—it drops to <strong>$500</strong>. If it subsequently rises by <strong>50%</strong>, you gain 50% of $500 ($250), leaving you with <strong>$750</strong> (still down 25% overall). Recovering from a 50% drop requires a <strong>+100%</strong> gain.
+          </p>
+          <h3>Pitfall B: Stacked Discounts Are Multiplicative, Not Additive</h3>
+          <p>
+            Retailers frequently advertise "20% off, plus an extra 15% off at checkout." Many shoppers mistakenly add 20% + 15% and expect a 35% discount. In reality, the second discount applies to the already-reduced price: on a $100 item, 20% off yields $80, and 15% off $80 deducts $12, resulting in <strong>$68</strong>—an effective total discount of <strong>32%</strong>.
+          </p>
+          <h3>Pitfall C: Percentage Points vs. Percentage Change</h3>
+          <p>
+            Suppose a central bank raises interest rates from <strong>3%</strong> to <strong>4%</strong>. In absolute terms, the rate increased by <strong>1 percentage point</strong> (<code>4% − 3% = 1%pt</code>). However, in relative terms, the borrowing cost increased by <strong>33.33%</strong> (<code>(4 − 3) ÷ 3 × 100</code>). Confusing percentage points with relative percentage change is one of the most common misinterpretations in economics and election polling.
+          </p>
+          <h3>Pitfall D: Profit Margin vs. Markup</h3>
+          <p>
+            <strong>Markup</strong> is calculated as a percentage of your <em>cost</em>, whereas <strong>gross margin</strong> is calculated as a percentage of your <em>selling price</em>. If a product costs $60 to manufacture and sells for $100, the profit is $40. Your markup on cost is <code>($40 ÷ $60) × 100 = 66.67%</code>, while your gross margin on revenue is <code>($40 ÷ $100) × 100 = 40%</code>.
+          </p>
+          <h3>Pitfall E: Reversing Sales Tax or Discounts Incorrectly</h3>
+          <p>
+            If an item costs <strong>$110</strong> including a 10% sales tax, subtracting 10% of $110 ($11) gives $99—which is wrong because the 10% tax was originally calculated on the smaller pre-tax base ($100), not on $110. To strip out an included tax, always divide by <code>(1 + Tax Rate)</code>: <code>$110 ÷ 1.10 = $100</code>.
+          </p>
+
+          <h2>6. Why Client-Side Browser Calculation Protects Your Privacy</h2>
+          <p>
+            Many online calculators transmit every keystroke to remote cloud servers for logging, analytics profiling, or server-side rendering. PercentLab is engineered as a zero-backend, single-page web application: all four solvers, precision rounders, comma formatters, and bulk list processors execute directly inside your device's JavaScript engine. Your proprietary pricing tiers, payroll adjustments, and financial figures remain 100% private on your own screen.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Accordion FAQ (10 Questions) -->
+    <section id="faq" class="section-block" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Questions &amp; Answers</span>
+          <h2 id="faq-heading">Frequently Asked Percentage Questions</h2>
+          <p>Quick answers to the most common percentage formulas, edge cases, and formatting questions.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>1. How do you calculate a percentage of a number?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Divide the percentage by 100 to convert it into a decimal, then multiply by your base number: <strong>(Percentage ÷ 100) × Number</strong>. For example, to find 15% of 240, compute <code>(15 ÷ 100) × 240 = 0.15 × 240 = 36</code>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>2. What is the exact formula for percentage increase and percentage decrease?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Subtract the starting (old) value from the final (new) value, divide that difference by the absolute value of the starting value, and multiply by 100: <strong>((New Value − Old Value) ÷ |Old Value|) × 100</strong>. A positive answer indicates a percentage increase, while a negative answer indicates a percentage decrease.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>3. How do I find out what percentage one number is of another?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Divide the part (the first number) by the whole (the second number) and multiply by 100: <strong>(Part ÷ Whole) × 100</strong>. For example, if you scored 45 points out of 180 possible points, calculate <code>(45 ÷ 180) × 100 = 25%</code>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>4. How do I calculate the original price before a percentage discount?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Divide the discounted sale price by <code>(1 − Discount % ÷ 100)</code>. For instance, if a jacket sells for $80 after a 20% discount, divide $80 by <code>(1 − 0.20) = 0.80</code>, which gives the original pre-sale price of <strong>$100</strong>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>5. What is the difference between percentage change and percentage points?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              <strong>Percentage points</strong> measure the direct arithmetic subtraction between two percentages (e.g., an unemployment rate moving from 4% to 6% rises by 2 percentage points). <strong>Percentage change</strong> measures the relative growth compared to the baseline: <code>((6 − 4) ÷ 4) × 100 = +50%</code> relative increase.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>6. Why can't you calculate a percentage change starting from zero?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              The percentage change equation divides the net change by the original value. Because dividing any number by zero is mathematically undefined, growth starting from <code>0</code> cannot be represented as a finite percentage. Our calculator safely detects a zero baseline and alerts you instead of displaying an error.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>7. Are two consecutive 10% discounts equal to a single 20% discount?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              No. Sequential discounts compound multiplicatively. Taking 10% off $100 lowers the price to $90, and taking an additional 10% off $90 deducts $9, resulting in a final price of <strong>$81</strong>—an effective combined discount of <strong>19%</strong>, not 20%.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>8. How do I add sales tax or a tip using percentages?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Multiply your base amount by <code>(1 + Percentage ÷ 100)</code>, or use Mode 04 (Add or Subtract Percentage) set to <strong>Add (+%) Tax / Markup</strong>. For example, adding an 8.5% tax to $120 yields <code>120 × 1.085 = $130.20</code>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>9. How does the Decimal Precision and Comma Separator filter work?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Use the top control bar to switch between <strong>Auto (Smart)</strong> rounding (which strips trailing zeros while keeping up to 4 significant decimals), fixed <strong>2 Decimals</strong> (ideal for currency), <strong>4 Decimals</strong> (ideal for scientific/financial rates), or <strong>Whole Number</strong>. Unchecking <strong>Comma Separators</strong> outputs plain numbers like <code>1250.50</code> for friction-free pasting into Excel, Google Sheets, or code editors.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>10. Does this percentage calculator work on mobile phones and tablets?</span>
+              <span class="faq-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="faq-answer">
+              Yes. The interface adapts responsively to any smartphone, tablet, or desktop screen, featuring numeric input keypads on mobile devices, single-mode view filters for compact screens, and one-tap clipboard copy actions.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ADSTERRA AD SLOT #4: FOOTER BANNER (728x90 Desktop / Responsive)      -->
+    <!-- Placed cleanly above the site footer.                                 -->
+    <!-- ===================================================================== -->
+    <div class="container">
+      <aside class="ad-wrapper" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <div id="ad-slot-footer" class="ad-slot-box ad-slot-leaderboard">
+          <!-- PASTE ADSTERRA FOOTER 728x90 / RESPONSIVE <script> TAG HERE -->
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="brand">
+            <div class="brand-emblem" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="5" x2="5" y2="19"></line>
+                <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                <circle cx="17.5" cy="17.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <span class="brand-title">PercentLab <span class="brand-badge">RatioPro</span></span>
+          </a>
+          <p class="footer-desc">
+            Precision browser-based percentage calculators, ratio analyzers, and batch discount tools engineered for instant, private everyday math.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Percentage Modes</h4>
+          <ul>
+            <li><a href="#workspace" data-footer-filter="pct-of">Percentage of a Number</a></li>
+            <li><a href="#workspace" data-footer-filter="what-pct">Percentage Ratio (Is What %)</a></li>
+            <li><a href="#workspace" data-footer-filter="pct-change">Percentage Increase / Decrease</a></li>
+            <li><a href="#workspace" data-footer-filter="add-sub">Discount &amp; Tax Solver</a></li>
+            <li><a href="#bulk-workspace" data-footer-filter="bulk">Bulk List Batch Tool</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Formula Reference</h4>
+          <ul>
+            <li><a href="#formula-guide">Core Percentage Equations</a></li>
+            <li><a href="#formula-guide">Percentage Increase Formula</a></li>
+            <li><a href="#formula-guide">Stacked Discounts Guide</a></li>
+            <li><a href="#formula-guide">Margin vs. Markup Rules</a></li>
+            <li><a href="#faq">Percentage FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Privacy &amp; Standards</h4>
+          <ul>
+            <li><a href="#workspace">100% Client-Side Execution</a></li>
+            <li><a href="#historyCard">Local Browser Storage Only</a></li>
+            <li><a href="#faq">Zero Data Transmission</a></li>
+            <li><a href="#top">Back to Top &uarr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 PercentLab (RatioPro). All calculations run locally in your browser.</span>
+        <span>Built for precision arithmetic, financial clarity &amp; everyday productivity.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ------------------------------------------------------------------
+         State & Configuration
+      ------------------------------------------------------------------ */
+      const STORAGE_KEY = 'percentlab_history_v1';
+      const state = {
+        modeFilter: 'all',
+        precision: 'auto',
+        useCommas: true,
+        s4Operation: 'sub', // 'sub' or 'add'
+        historyFilter: 'all',
+        history: []
+      };
+
+      /* ------------------------------------------------------------------
+         Formatting Helpers
+      ------------------------------------------------------------------ */
+      function formatNum(value) {
+        if (!Number.isFinite(value)) return 'Undefined';
+        if (Object.is(value, -0)) value = 0;
+
+        let rounded;
+        if (state.precision === 'auto') {
+          rounded = Math.round((value + Number.EPSILON) * 10000) / 10000;
+        } else {
+          const decimals = parseInt(state.precision, 10);
+          const factor = Math.pow(10, decimals);
+          rounded = Math.round((value + Number.EPSILON) * factor) / factor;
+        }
+
+        if (state.useCommas) {
+          if (state.precision === 'auto') {
+            return rounded.toLocaleString('en-US', {
+              minimumFractionDigits: 0,
+              maximumFractionDigits: 4
+            });
+          }
+          const dec = parseInt(state.precision, 10);
+          return rounded.toLocaleString('en-US', {
+            minimumFractionDigits: dec,
+            maximumFractionDigits: dec
+          });
+        } else {
+          if (state.precision === 'auto') {
+            return String(rounded);
+          }
+          const dec = parseInt(state.precision, 10);
+          return rounded.toFixed(dec);
+        }
+      }
+
+      function formatSigned(value) {
+        if (!Number.isFinite(value)) return 'Undefined';
+        const prefix = value > 0 ? '+' : '';
+        return prefix + formatNum(value);
+      }
+
+      function clampPercent(pct) {
+        if (!Number.isFinite(pct) || pct < 0) return 0;
+        if (pct > 100) return 100;
+        return pct;
+      }
+
+      /* ------------------------------------------------------------------
+         Solver 1: What is [X]% of [Y]?
+      ------------------------------------------------------------------ */
+      function updateSolver1() {
+        const pct = parseFloat(document.getElementById('s1-pct').value);
+        const base = parseFloat(document.getElementById('s1-base').value);
+
+        const resEl = document.getElementById('s1-result');
+        const secEl = document.getElementById('s1-secondary');
+        const barLeft = document.getElementById('s1-bar-left');
+        const barRight = document.getElementById('s1-bar-right');
+        const barFill = document.getElementById('s1-bar-fill');
+        const formulaEl = document.getElementById('s1-formula');
+
+        if (Number.isNaN(pct) || Number.isNaN(base)) {
+          resEl.textContent = '—';
+          secEl.textContent = 'Enter both numbers';
+          barLeft.textContent = 'Share: 0%';
+          barRight.textContent = 'Remainder: 100%';
+          barFill.style.width = '0%';
+          formulaEl.textContent = '(X ÷ 100) × Y = Result';
+          return;
+        }
+
+        const result = (pct / 100) * base;
+        const remainder = base - result;
+        const remPct = 100 - pct;
+
+        resEl.textContent = formatNum(result);
+        secEl.textContent = `Remaining: ${formatNum(remainder)} (${formatNum(remPct)}%)`;
+        barLeft.textContent = `Share: ${formatNum(pct)}%`;
+        barRight.textContent = `Remainder: ${formatNum(remPct)}%`;
+        barFill.style.width = `${clampPercent(pct)}%`;
+        formulaEl.textContent = `${formatNum(pct)}% of ${formatNum(base)} = (${formatNum(pct)} ÷ 100) × ${formatNum(base)} = ${formatNum(result)}`;
+      }
+
+      /* ------------------------------------------------------------------
+         Solver 2: [X] is what percentage of [Y]?
+      ------------------------------------------------------------------ */
+      function updateSolver2() {
+        const part = parseFloat(document.getElementById('s2-part').value);
+        const whole = parseFloat(document.getElementById('s2-whole').value);
+
+        const resEl = document.getElementById('s2-result');
+        const secEl = document.getElementById('s2-secondary');
+        const barLeft = document.getElementById('s2-bar-left');
+        const barRight = document.getElementById('s2-bar-right');
+        const barFill = document.getElementById('s2-bar-fill');
+        const formulaEl = document.getElementById('s2-formula');
+
+        if (Number.isNaN(part) || Number.isNaN(whole)) {
+          resEl.textContent = '—';
+          secEl.textContent = 'Enter both numbers';
+          barLeft.textContent = '0 / 0';
+          barRight.textContent = '0% of Whole';
+          barFill.style.width = '0%';
+          formulaEl.textContent = '(X ÷ Y) × 100 = Percentage';
+          return;
+        }
+
+        if (whole === 0) {
+          resEl.textContent = 'Undefined (÷ 0)';
+          secEl.textContent = 'Whole value cannot be 0';
+          barLeft.textContent = `${formatNum(part)} / 0`;
+          barRight.textContent = 'Division by zero';
+          barFill.style.width = '0%';
+          formulaEl.textContent = `(${formatNum(part)} ÷ 0) × 100 = Undefined`;
+          return;
+        }
+
+        const pct = (part / whole) * 100;
+        const unfilledPct = 100 - pct;
+        const unfilledVal = whole - part;
+
+        resEl.textContent = `${formatNum(pct)}%`;
+        secEl.textContent = `Unfilled Share: ${formatNum(unfilledPct)}% (${formatNum(unfilledVal)})`;
+        barLeft.textContent = `${formatNum(part)} / ${formatNum(whole)}`;
+        barRight.textContent = `${formatNum(pct)}% of Whole`;
+        barFill.style.width = `${clampPercent(pct)}%`;
+        formulaEl.textContent = `(${formatNum(part)} ÷ ${formatNum(whole)}) × 100 = ${formatNum(pct)}%`;
+      }
+
+      /* ------------------------------------------------------------------
+         Solver 3: Percentage Change from [Old] to [New]
+      ------------------------------------------------------------------ */
+      function updateSolver3() {
+        const oldVal = parseFloat(document.getElementById('s3-old').value);
+        const newVal = parseFloat(document.getElementById('s3-new').value);
+
+        const badgeEl = document.getElementById('s3-badge');
+        const resEl = document.getElementById('s3-result');
+        const secEl = document.getElementById('s3-secondary');
+        const barLeft = document.getElementById('s3-bar-left');
+        const barRight = document.getElementById('s3-bar-right');
+        const barFill = document.getElementById('s3-bar-fill');
+        const formulaEl = document.getElementById('s3-formula');
+
+        resEl.classList.remove('positive', 'negative');
+        barFill.classList.remove('delta-pos', 'delta-neg');
+
+        if (Number.isNaN(oldVal) || Number.isNaN(newVal)) {
+          badgeEl.textContent = 'Percentage Change';
+          resEl.textContent = '—';
+          secEl.textContent = 'Enter initial & final values';
+          barLeft.textContent = 'Direction: Neutral';
+          barRight.textContent = 'Magnitude: 0%';
+          barFill.style.width = '0%';
+          formulaEl.textContent = '((New − Old) ÷ |Old|) × 100';
+          return;
+        }
+
+        const diff = newVal - oldVal;
+
+        if (oldVal === 0) {
+          badgeEl.textContent = 'Undefined Baseline';
+          resEl.textContent = 'Undefined (from 0)';
+          secEl.textContent = `Net Difference (Δ): ${formatSigned(diff)}`;
+          barLeft.textContent = 'Baseline cannot be 0';
+          barRight.textContent = 'Division by zero';
+          barFill.style.width = '0%';
+          formulaEl.textContent = `((${formatNum(newVal)} − 0) ÷ |0|) × 100 = Undefined`;
+          return;
+        }
+
+        const pctChange = (diff / Math.abs(oldVal)) * 100;
+        const absPct = Math.abs(pctChange);
+
+        if (pctChange > 0) {
+          badgeEl.textContent = 'Percentage Increase';
+          resEl.classList.add('positive');
+          barFill.classList.add('delta-pos');
+          barLeft.textContent = 'Direction: Increase (+)';
+        } else if (pctChange < 0) {
+          badgeEl.textContent = 'Percentage Decrease';
+          resEl.classList.add('negative');
+          barFill.classList.add('delta-neg');
+          barLeft.textContent = 'Direction: Decrease (−)';
+        } else {
+          badgeEl.textContent = 'No Change';
+          barLeft.textContent = 'Direction: Unchanged (0%)';
+        }
+
+        resEl.textContent = `${formatSigned(pctChange)}%`;
+        secEl.textContent = `Net Difference (Δ): ${formatSigned(diff)}`;
+        barRight.textContent = `Magnitude: ${formatNum(absPct)}%`;
+        barFill.style.width = `${clampPercent(absPct)}%`;
+        formulaEl.textContent = `((${formatNum(newVal)} − ${formatNum(oldVal)}) ÷ |${formatNum(oldVal)}|) × 100 = ${formatSigned(pctChange)}%`;
+      }
+
+      /* ------------------------------------------------------------------
+         Solver 4: Add or Subtract Percentage
+      ------------------------------------------------------------------ */
+      function updateSolver4() {
+        const base = parseFloat(document.getElementById('s4-base').value);
+        const pct = parseFloat(document.getElementById('s4-pct').value);
+
+        const resEl = document.getElementById('s4-result');
+        const secEl = document.getElementById('s4-secondary');
+        const barLeft = document.getElementById('s4-bar-left');
+        const barRight = document.getElementById('s4-bar-right');
+        const barFill = document.getElementById('s4-bar-fill');
+        const formulaEl = document.getElementById('s4-formula');
+
+        barFill.classList.remove('delta-pos', 'delta-neg');
+
+        if (Number.isNaN(base) || Number.isNaN(pct)) {
+          resEl.textContent = '—';
+          secEl.textContent = 'Enter base amount & percentage';
+          barLeft.textContent = 'Base: 100%';
+          barRight.textContent = 'Adjustment: 0%';
+          barFill.style.width = '100%';
+          formulaEl.textContent = 'Base ± (Base × %) = Final Total';
+          return;
+        }
+
+        const delta = base * (pct / 100);
+        const isAdd = state.s4Operation === 'add';
+        const total = isAdd ? base + delta : base - delta;
+
+        resEl.textContent = formatNum(total);
+
+        if (isAdd) {
+          secEl.textContent = `Added Amount (+): +${formatNum(delta)}`;
+          barLeft.textContent = `Base: 100%`;
+          barRight.textContent = `Markup/Tax: +${formatNum(pct)}%`;
+          barFill.classList.add('delta-pos');
+          const ratioWidth = total !== 0 ? clampPercent((base / total) * 100) : 100;
+          barFill.style.width = `${ratioWidth}%`;
+          formulaEl.textContent = `${formatNum(base)} + (${formatNum(base)} × ${formatNum(pct)}%) = ${formatNum(base)} + ${formatNum(delta)} = ${formatNum(total)}`;
+        } else {
+          secEl.textContent = `Discount Saved (−): −${formatNum(delta)}`;
+          const payablePct = Math.max(0, 100 - pct);
+          barLeft.textContent = `Payable: ${formatNum(payablePct)}%`;
+          barRight.textContent = `Discount: ${formatNum(pct)}%`;
+          barFill.style.width = `${clampPercent(payablePct)}%`;
+          formulaEl.textContent = `${formatNum(base)} − (${formatNum(base)} × ${formatNum(pct)}%) = ${formatNum(base)} − ${formatNum(delta)} = ${formatNum(total)}`;
+        }
+      }
+
+      /* ------------------------------------------------------------------
+         Bulk Percentage / Discount Batch Tool
+      ------------------------------------------------------------------ */
+      let lastBulkPlainValues = [];
+      let lastBulkFullLines = [];
+
+      function updateBulkTool() {
+        const rawText = document.getElementById('bulkInputArea').value;
+        const op = document.getElementById('bulkOpSelect').value;
+        const pct = parseFloat(document.getElementById('bulkPctInput').value);
+        const outputBox = document.getElementById('bulkOutputBox');
+        const countLabel = document.getElementById('bulkCountLabel');
+
+        const tokens = rawText
+          .split(/[\n,;]+/)
+          .map(t => t.trim())
+          .filter(t => t.length > 0);
+
+        const numbers = tokens
+          .map(t => parseFloat(t.replace(/[^0-9.\-+eE]/g, '')))
+          .filter(n => !Number.isNaN(n) && Number.isFinite(n));
+
+        countLabel.textContent = `${numbers.length} ${numbers.length === 1 ? 'item' : 'items'}`;
+
+        if (numbers.length === 0 || Number.isNaN(pct)) {
+          outputBox.textContent = 'Enter valid numbers and a percentage to calculate...';
+          lastBulkPlainValues = [];
+          lastBulkFullLines = [];
+          return;
+        }
+
+        lastBulkPlainValues = [];
+        lastBulkFullLines = [];
+
+        numbers.forEach(num => {
+          const delta = num * (pct / 100);
+          let finalVal = 0;
+          let lineStr = '';
+
+          if (op === 'sub') {
+            finalVal = num - delta;
+            lineStr = `${formatNum(num)}  −${formatNum(pct)}%  →  ${formatNum(finalVal)}`;
+          } else if (op === 'add') {
+            finalVal = num + delta;
+            lineStr = `${formatNum(num)}  +${formatNum(pct)}%  →  ${formatNum(finalVal)}`;
+          } else {
+            finalVal = delta;
+            lineStr = `${formatNum(pct)}% of ${formatNum(num)}  =  ${formatNum(finalVal)}`;
+          }
+
+          lastBulkPlainValues.push(formatNum(finalVal));
+          lastBulkFullLines.push(lineStr);
+        });
+
+        outputBox.textContent = lastBulkFullLines.join('\n');
+      }
+
+      function updateAll() {
+        updateSolver1();
+        updateSolver2();
+        updateSolver3();
+        updateSolver4();
+        updateBulkTool();
+      }
+
+      /* ------------------------------------------------------------------
+         Calculation History (localStorage)
+      ------------------------------------------------------------------ */
+      const modeNames = {
+        'pct-of': '% of Number',
+        'what-pct': 'Ratio',
+        'pct-change': '% Change',
+        'add-sub': 'Add/Sub (%)'
+      };
+
+      function loadHistory() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (Array.isArray(parsed)) state.history = parsed;
+          }
+        } catch (e) {
+          state.history = [];
+        }
+        renderHistory();
+      }
+
+      function saveHistory() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.history.slice(0, 30)));
+        } catch (e) {
+          // Ignore quota or private mode storage restrictions
+        }
+      }
+
+      function addHistoryEntry(mode, equationText, resultText) {
+        if (!equationText || equationText.includes('—')) return;
+        // Avoid duplicate consecutive entries
+        if (state.history.length > 0 && state.history[0].equation === equationText) return;
+
+        state.history.unshift({
+          id: Date.now(),
+          mode,
+          equation: equationText,
+          result: resultText
+        });
+        if (state.history.length > 30) state.history.pop();
+        saveHistory();
+        renderHistory();
+      }
+
+      function renderHistory() {
+        const listEl = document.getElementById('historyList');
+        const filtered = state.historyFilter === 'all'
+          ? state.history
+          : state.history.filter(item => item.mode === state.historyFilter);
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = '<div class="history-empty">No saved calculations in this filter yet. Click "Copy Result" or "Copy Formula" on any solver to record it.</div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(item => `
+          <div class="history-item">
+            <div class="history-item-info">
+              <span class="history-item-mode">${modeNames[item.mode] || item.mode}</span>
+              <span class="history-item-eq" title="${item.equation}">${item.equation}</span>
+            </div>
+            <button type="button" class="history-copy-mini" data-copy-raw="${encodeURIComponent(item.result)}">Copy</button>
+          </div>
+        `).join('');
+      }
+
+      /* ------------------------------------------------------------------
+         Clipboard Helper
+      ------------------------------------------------------------------ */
+      async function copyTextWithFeedback(text, btnEl) {
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (err) {
+          const temp = document.createElement('textarea');
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+        }
+
+        if (btnEl) {
+          const orig = btnEl.textContent;
+          btnEl.classList.add('copied');
+          btnEl.textContent = 'Copied!';
+          setTimeout(() => {
+            btnEl.classList.remove('copied');
+            btnEl.textContent = orig;
+          }, 1400);
+        }
+      }
+
+      /* ------------------------------------------------------------------
+         Event Listeners
+      ------------------------------------------------------------------ */
+      // Live Input Listeners
+      ['s1-pct', 's1-base'].forEach(id => document.getElementById(id).addEventListener('input', updateSolver1));
+      ['s2-part', 's2-whole'].forEach(id => document.getElementById(id).addEventListener('input', updateSolver2));
+      ['s3-old', 's3-new'].forEach(id => document.getElementById(id).addEventListener('input', updateSolver3));
+      ['s4-base', 's4-pct'].forEach(id => document.getElementById(id).addEventListener('input', updateSolver4));
+
+      // Solver 4 Add/Subtract Toggle
+      const s4SubBtn = document.getElementById('s4-mode-sub');
+      const s4AddBtn = document.getElementById('s4-mode-add');
+
+      s4SubBtn.addEventListener('click', () => {
+        state.s4Operation = 'sub';
+        s4SubBtn.classList.add('active-sub');
+        s4AddBtn.classList.remove('active-add');
+        updateSolver4();
+      });
+
+      s4AddBtn.addEventListener('click', () => {
+        state.s4Operation = 'add';
+        s4AddBtn.classList.add('active-add');
+        s4SubBtn.classList.remove('active-sub');
+        updateSolver4();
+      });
+
+      // Bulk Tool Listeners
+      document.getElementById('bulkInputArea').addEventListener('input', updateBulkTool);
+      document.getElementById('bulkOpSelect').addEventListener('change', updateBulkTool);
+      document.getElementById('bulkPctInput').addEventListener('input', updateBulkTool);
+
+      document.getElementById('copyBulkValuesBtn').addEventListener('click', function () {
+        copyTextWithFeedback(lastBulkPlainValues.join('\n'), this);
+      });
+
+      document.getElementById('copyBulkFullBtn').addEventListener('click', function () {
+        copyTextWithFeedback(lastBulkFullLines.join('\n'), this);
+      });
+
+      document.getElementById('bulkResetBtn').addEventListener('click', () => {
+        document.getElementById('bulkOpSelect').value = 'sub';
+        document.getElementById('bulkPctInput').value = '15';
+        document.getElementById('bulkInputArea').value = '120\n250\n499.99\n1200';
+        updateBulkTool();
+      });
+
+      // Mode Filter Bar
+      function applyModeFilter(filterVal) {
+        state.modeFilter = filterVal;
+        document.querySelectorAll('[data-mode-filter]').forEach(btn => {
+          btn.classList.toggle('active', btn.getAttribute('data-mode-filter') === filterVal);
+        });
+
+        const grid = document.getElementById('solversGrid');
+        const solverCards = document.querySelectorAll('.solver-card');
+        const bulkCard = document.getElementById('bulkCard');
+        const historyCard = document.getElementById('historyCard');
+        const secondaryWrap = document.getElementById('bulk-workspace');
+
+        if (filterVal === 'all') {
+          grid.style.display = 'grid';
+          grid.classList.remove('single-focus');
+          solverCards.forEach(c => c.classList.remove('hidden'));
+          bulkCard.classList.remove('hidden');
+          historyCard.classList.remove('hidden');
+          secondaryWrap.style.gridTemplateColumns = '';
+        } else if (filterVal === 'bulk') {
+          grid.style.display = 'none';
+          bulkCard.classList.remove('hidden');
+          historyCard.classList.remove('hidden');
+          secondaryWrap.style.gridTemplateColumns = '';
+        } else {
+          grid.style.display = 'grid';
+          grid.classList.add('single-focus');
+          solverCards.forEach(c => {
+            c.classList.toggle('hidden', c.getAttribute('data-solver') !== filterVal);
+          });
+          bulkCard.classList.add('hidden');
+          historyCard.classList.remove('hidden');
+          secondaryWrap.style.gridTemplateColumns = 'minmax(0, 820px)';
+          secondaryWrap.style.justifyContent = 'center';
+        }
+      }
+
+      document.querySelectorAll('[data-mode-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          applyModeFilter(btn.getAttribute('data-mode-filter'));
+        });
+      });
+
+      // Footer quick filter links
+      document.querySelectorAll('[data-footer-filter]').forEach(link => {
+        link.addEventListener('click', () => {
+          applyModeFilter(link.getAttribute('data-footer-filter'));
+        });
+      });
+
+      // Precision & Comma Controls
+      document.getElementById('precisionSelect').addEventListener('change', (e) => {
+        state.precision = e.target.value;
+        updateAll();
+      });
+
+      document.getElementById('commaToggle').addEventListener('change', (e) => {
+        state.useCommas = e.target.checked;
+        updateAll();
+      });
+
+      // Copy Result & Copy Formula Buttons
+      document.querySelectorAll('[data-copy-target]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-copy-target');
+          const mode = btn.getAttribute('data-log-mode');
+          const solverPrefix = btn.getAttribute('data-log-id');
+          const textToCopy = document.getElementById(targetId).textContent.trim();
+          const eqText = document.getElementById(`${solverPrefix}-formula`).textContent.trim();
+          const resText = document.getElementById(`${solverPrefix}-result`).textContent.trim();
+
+          copyTextWithFeedback(textToCopy, btn);
+          addHistoryEntry(mode, eqText, resText);
+        });
+      });
+
+      // Individual Solver Reset Buttons
+      const defaults = {
+        s1: { 's1-pct': '15', 's1-base': '840' },
+        s2: { 's2-part': '45', 's2-whole': '300' },
+        s3: { 's3-old': '240', 's3-new': '300' },
+        s4: { 's4-base': '180', 's4-pct': '20' }
+      };
+
+      document.querySelectorAll('[data-reset]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-reset');
+          const map = defaults[key];
+          if (map) {
+            Object.entries(map).forEach(([id, val]) => {
+              document.getElementById(id).value = val;
+            });
+          }
+          if (key === 's4') {
+            state.s4Operation = 'sub';
+            s4SubBtn.classList.add('active-sub');
+            s4AddBtn.classList.remove('active-add');
+          }
+          updateAll();
+        });
+      });
+
+      // History Filter & Clear
+      document.querySelectorAll('[data-hfilter]').forEach(chip => {
+        chip.addEventListener('click', () => {
+          state.historyFilter = chip.getAttribute('data-hfilter');
+          document.querySelectorAll('[data-hfilter]').forEach(c => {
+            c.classList.toggle('active', c === chip);
+          });
+          renderHistory();
+        });
+      });
+
+      document.getElementById('clearHistoryBtn').addEventListener('click', () => {
+        state.history = [];
+        saveHistory();
+        renderHistory();
+      });
+
+      document.getElementById('historyList').addEventListener('click', (e) => {
+        const copyBtn = e.target.closest('[data-copy-raw]');
+        if (copyBtn) {
+          const raw = decodeURIComponent(copyBtn.getAttribute('data-copy-raw'));
+          copyTextWithFeedback(raw, copyBtn);
+        }
+      });
+
+      // Initialize
+      updateAll();
+      loadHistory();
+    })();
+  </script>
+</body>
+</html>
